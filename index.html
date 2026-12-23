@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#120c08">
+<meta name="description" content="Formicario: cuida tu propia colonia de hormigas en un hormiguero natural o en un terrario modular, solo o con la comunidad.">
+<title>Formicario · tu colonia de hormigas</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="scene" aria-label="Tu hormiguero con las hormigas moviéndose"></canvas>
+  <div id="hud" hidden></div>
+  <main id="panel" hidden></main>
+  <nav id="tabs" hidden aria-label="Secciones">
+    <button data-tab="colonia" class="active"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v10H3zM3 10l9-6 9 6"/></svg>Colonia</button>
+    <button data-tab="comunidad"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M15 15c3 0 6 1.5 6 5"/></svg>Comunidad</button>
+    <button data-tab="especies"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg>Especies</button>
+    <button data-tab="tienda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/></svg>Tienda</button>
+  </nav>
+  <div id="onboarding" hidden></div>
+  <div id="sheet-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
